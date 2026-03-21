@@ -1,2 +1,3 @@
-# fast-recommendation-engine-fsah
-Automated issue comment bot repository
+# Fast Recommendation Engine Fsah
+
+Automated issue comment bot repository.
